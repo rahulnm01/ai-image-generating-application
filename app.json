@@ -21,7 +21,8 @@
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "android.permission.ACCESS_MEDIA_LOCATION",
         "android.permission.RECORD_AUDIO"
-      ]
+      ],
+      "package": "com.rahulnm007.aiimagegenapp"
     },
     "web": {
       "bundler": "metro",

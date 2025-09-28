@@ -16,7 +16,7 @@ const GetFeaturedCategoryList=()=>axiosClient.get('/ai-models?filters[isFeatured
 
 const GetAiModels=(type)=>axiosClient.get('/ai-models?filters['+type+'][$eq]=true')
 
-const AIGenerateImage=(data)=>axiosClient.post('http://192.168.29.189:8082/aimodel',data);
+const AIGenerateImage=(data)=>axiosClient.post('http://172.20.10.2:8082/aimodel',data);
 
 const UpdateUserCredits=(documentId,data)=>axiosClient.put('/user-lists/'+documentId,{data:data});
 
